@@ -8,7 +8,7 @@
 1. Setup the working directory by creating a folder called `Fortuity 3.0`
     * Inside of that, create a folder called `workspace`
     * For convenience, move the `FortuityCreaterTool.jar` into the `Fortuity 3.0` folder too.
-2. Once Sourcetree is installed, clone the (Fortuity-Modpack)[https://github.com/Tommsy64/Fortuity-Modpack] repository.
+2. Once Sourcetree is installed, clone the [Fortuity-Modpack](https://github.com/Tommsy64/Fortuity-Modpack/) repository.
     * The URL is https://github.com/Tommsy64/Fortuity-Modpack.git
     * The destination path should be a folder called `fortuity` inside of the `workspace` folder.
 3. Your final worktree should look like this:
