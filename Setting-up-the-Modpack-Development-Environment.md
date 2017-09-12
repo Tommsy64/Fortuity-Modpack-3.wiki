@@ -3,6 +3,7 @@
    * If asked to install Mercurial, select no.
    * If asked about importing SSH keys, select no.
 2. Download the [Fortuity Creator](https://drive.google.com/uc?export=download&id=0B2LZltbOUNR_QVhNZGJycGlTQWs) tool.
+3. If for some reason you don't have Notepad++, download and install it (64-bit version).
 
 ### Cloning the Repository
 1. Setup the working directory by creating a folder called `Fortuity 3.0`
@@ -34,3 +35,4 @@ Fortuity 3.0
     * Make changes to the modpack in the second window.
     * Close game open and relaunch it from the Creator Tool.
 
+Notepad++ can be used to edit the config files located under `src/configs/`. See [here](https://github.com/Tommsy64/Fortuity-Modpack/wiki/Basic-Modpack-Knowledge) for more information on the folder layout.
