@@ -1,3 +1,3 @@
 # Welcome to the Fortuity Modpack wiki!
 
-Start [here](https://github.com/Tommsy64/Fortuity-Modpack/wiki/Basic-Modpack-Knowledge).
+Begin by setting up the modpack development environment [here](https://github.com/Tommsy64/Fortuity-Modpack/wiki/Setting-up-the-Modpack-Development-Environment).
